@@ -1,5 +1,5 @@
 # Build environment
-Follow the [Wireshark Developer’s Guide](https://www.wireshark.org/docs/wsdg_html/) to set up the build environment. (Because qtwirediff will be copied to the Wireshark directory to use tshark, its libraries and general Qt libraries, it shall be build with the same build tools and versions as Wireshark.)
+Follow the [Wireshark Developer’s Guide](https://www.wireshark.org/docs/wsdg_html/) to set up the build environment. (Because qtwirediff will be copied to the Wireshark directory to use tshark, its libraries and general Qt libraries, it shall be built with the same build tools and versions as Wireshark.)
 1. [Install Microsoft Visual Studio](https://www.wireshark.org/docs/wsdg_html_chunked/ChSetupWindows.html#ChSetupMSVC)
 2. [Install Qt](https://www.wireshark.org/docs/wsdg_html_chunked/ChSetupWindows.html#ChSetupQt)
 
