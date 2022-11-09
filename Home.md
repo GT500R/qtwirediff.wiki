@@ -4,7 +4,7 @@ Follow the [Wireshark Developer’s Guide](https://www.wireshark.org/docs/wsdg_h
 2. [Install Qt](https://www.wireshark.org/docs/wsdg_html_chunked/ChSetupWindows.html#ChSetupQt)
 
 # tshark dependencies
-qtwirediff requires tshark, its libraries and general Qt libraries in the Wireshark directory to run. These dependencies are listed here. (This might be helpful for users who want to have a standalone/portable qtwirediff "installation" independent of their Wireshark installation.)
+qtwirediff requires tshark, its libraries and general Qt libraries in the Wireshark directory to run. These dependencies are listed here. (This might be helpful for users who want to have a minimal standalone/portable qtwirediff "installation" independent of their Wireshark installation.)
 * /platforms
   * qwindows.dll
 * /styles
